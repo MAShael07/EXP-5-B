@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <link rel="stylesheet" href="style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cake Shop</title>
+</head>
+<body>
+  <header>CAKE SHOP</header>
+  <div class="cake-gallery">
+    <div>
+      <img src="red velvet.webp" alt="Red Velvet Cake">
+      <p>Red Velvet Cake – Rs. 500</p>
+    </div>
+    <div>
+      <img src="chocolate.webp" alt="Chocolate Cake">
+      <p>Chocolate Cake – Rs. 300</p>
+    </div>
+    <div>
+      <img src="butterscotch.webp" alt="Butterscotch Cake">
+      <p>Butterscotch Cake – Rs. 450</p>
+    </div>
+    <div>
+      <img src="vanilla.webp" alt="Vanilla Cake">
+      <p>Vanilla Cake – Rs. 350</p>
+    </div>
+  </div>
+  <div class="order-box">
+    <h2>Order Cake</h2>
+    <label>Red Velvet Cake (Quantity)</label>
+    <input type="number" id="redvelvet" value="0">
+    <label>Chocolate Cake (Quantity)</label>
+    <input type="number" id="chocolate" value="0">
+    <label>Butterscotch Cake (Quantity)</label>
+    <input type="number" id="butterscotch" value="0">
+    <label>Vanilla Cake (Quantity)</label>
+    <input type="number" id="vanilla" value="0">
+    <button onclick="calculateBill()">Place Order</button>
+    <div class="bill-box" id="billBox">
+      Purchase Order Bill!!! <br>
+      Total Price: <span id="totalPrice">Rs. 0</span>
+    </div>
+  </div>
+</body>
+<script src="script.js"></script>
+</html>
